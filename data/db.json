@@ -408,9 +408,9 @@
   },
   "1383649604": {
    "flow": "reg",
-   "step": "name",
+   "step": "teacher",
    "data": {
-    "name": "Mustafa",
+    "name": "مصطفى",
     "redo": true
    }
   },
@@ -428,6 +428,6 @@
   }
  },
  "meta": {
-  "updated_at": 1796383251
+  "updated_at": 1796399416
  }
 }
