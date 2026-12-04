@@ -307,10 +307,13 @@
    "uid": 5560353610
   },
   "1383649604": {
-   "name": "Mustafa",
-   "teacher": null,
+   "name": "مصطفى",
+   "teacher": false,
    "username": "@mustafa_e_07",
    "joined": 1796367531,
+   "stats": {},
+   "flashcards": [],
+   "last_quiz": null,
    "uid": 1383649604
   },
   "7098152683": {
@@ -406,14 +409,6 @@
     "redo": true
    }
   },
-  "1383649604": {
-   "flow": "reg",
-   "step": "teacher",
-   "data": {
-    "name": "مصطفى",
-    "redo": true
-   }
-  },
   "7098152683": {
    "flow": "quiznum",
    "step": "pool",
@@ -425,9 +420,17 @@
     "title": "تاقیکردنەوەی تایبەت",
     "n": 2
    }
+  },
+  "1383649604": {
+   "flow": "mq",
+   "step": "sel",
+   "data": {
+    "sel": [],
+    "path": []
+   }
   }
  },
  "meta": {
-  "updated_at": 1796399416
+  "updated_at": 1796399649
  }
 }
