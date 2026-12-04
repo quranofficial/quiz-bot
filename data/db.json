@@ -422,18 +422,19 @@
    }
   },
   "1383649604": {
-   "flow": "mq",
-   "step": "sel",
+   "flow": "quiznum",
+   "step": "pool",
    "data": {
-    "sel": [
-     "f6446fd71",
-     "f01998251"
+    "pool": [
+     "q0f93726b",
+     "q090342db"
     ],
-    "path": []
+    "title": "تاقیکردنەوەی تایبەت",
+    "n": 2
    }
   }
  },
  "meta": {
-  "updated_at": 1796399728
+  "updated_at": 1796399744
  }
 }
