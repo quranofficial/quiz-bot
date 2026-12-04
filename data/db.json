@@ -357,7 +357,24 @@
  "reports": {},
  "inbox": {},
  "events": {},
- "sessions": {},
+ "sessions": {
+  "7098152683": {
+   "uid": 7098152683,
+   "folder_id": "custom",
+   "folder_title": "تاقیکردنەوەی تایبەت",
+   "qids": [
+    "q0f93726b",
+    "q090342db"
+   ],
+   "idx": 0,
+   "answers": [],
+   "ts": 1796383251.745767,
+   "src": "section",
+   "event_id": null,
+   "date": null,
+   "extra": {}
+  }
+ },
  "wizard": {
   "8634363348": {
    "flow": "mq",
@@ -411,6 +428,6 @@
   }
  },
  "meta": {
-  "updated_at": 1796383244
+  "updated_at": 1796383251
  }
 }
