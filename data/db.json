@@ -420,20 +420,9 @@
     "title": "تاقیکردنەوەی تایبەت",
     "n": 2
    }
-  },
-  "1383649604": {
-   "flow": "ask",
-   "step": "text",
-   "data": {
-    "path": [
-     "f6446fd71"
-    ],
-    "text": null,
-    "photo": null
-   }
   }
  },
  "meta": {
-  "updated_at": 1796399684
+  "updated_at": 1796399693
  }
 }
