@@ -422,17 +422,16 @@
    }
   },
   "1383649604": {
-   "flow": "mq",
-   "step": "sel",
+   "flow": "ask",
+   "step": "nav",
    "data": {
-    "sel": [],
-    "path": [
-     "f0a72902f"
-    ]
+    "path": [],
+    "text": null,
+    "photo": null
    }
   }
  },
  "meta": {
-  "updated_at": 1796399656
+  "updated_at": 1796399674
  }
 }
