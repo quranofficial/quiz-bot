@@ -314,10 +314,13 @@
    "uid": 1383649604
   },
   "7098152683": {
-   "name": "M.dlxwaz",
-   "teacher": null,
+   "name": "میوان",
+   "teacher": false,
    "username": "@dlxwazbiology",
    "joined": 1796383167,
+   "stats": {},
+   "flashcards": [],
+   "last_quiz": null,
    "uid": 7098152683
   }
  },
@@ -393,14 +396,9 @@
     "name": "Mustafa",
     "redo": true
    }
-  },
-  "7098152683": {
-   "flow": "reg",
-   "step": "name",
-   "data": {}
   }
  },
  "meta": {
-  "updated_at": 1796383167
+  "updated_at": 1796383182
  }
 }
