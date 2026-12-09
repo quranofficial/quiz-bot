@@ -327,10 +327,13 @@
    "uid": 7098152683
   },
   "5258498721": {
-   "name": "Hani sherwan",
-   "teacher": null,
+   "name": "هەنی",
+   "teacher": false,
    "username": "",
    "joined": 1796799787,
+   "stats": {},
+   "flashcards": [],
+   "last_quiz": null,
    "uid": 5258498721
   }
  },
@@ -439,14 +442,9 @@
     "title": "تاقیکردنەوەی تایبەت",
     "n": 2
    }
-  },
-  "5258498721": {
-   "flow": "reg",
-   "step": "name",
-   "data": {}
   }
  },
  "meta": {
-  "updated_at": 1796799787
+  "updated_at": 1796799801
  }
 }
