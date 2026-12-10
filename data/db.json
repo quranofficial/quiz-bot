@@ -337,10 +337,13 @@
    "uid": 5258498721
   },
   "5255941339": {
-   "name": "Kalle",
-   "teacher": null,
+   "name": "کاڵی",
+   "teacher": false,
    "username": "",
    "joined": 1796909685,
+   "stats": {},
+   "flashcards": [],
+   "last_quiz": null,
    "uid": 5255941339
   }
  },
@@ -449,16 +452,9 @@
     "title": "تاقیکردنەوەی تایبەت",
     "n": 2
    }
-  },
-  "5255941339": {
-   "flow": "reg",
-   "step": "teacher",
-   "data": {
-    "name": "کاڵی"
-   }
   }
  },
  "meta": {
-  "updated_at": 1796909693
+  "updated_at": 1796909707
  }
 }
