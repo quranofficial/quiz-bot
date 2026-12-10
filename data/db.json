@@ -458,13 +458,11 @@
    "step": "sel",
    "data": {
     "sel": [],
-    "path": [
-     "f_sample_sec"
-    ]
+    "path": []
    }
   }
  },
  "meta": {
-  "updated_at": 1796909751
+  "updated_at": 1796909762
  }
 }
