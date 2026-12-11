@@ -505,20 +505,9 @@
    "flow": "reg",
    "step": "name",
    "data": {}
-  },
-  "8271842308": {
-   "flow": "ask",
-   "step": "text",
-   "data": {
-    "path": [
-     "f_sample_sec"
-    ],
-    "text": null,
-    "photo": null
-   }
   }
  },
  "meta": {
-  "updated_at": 1797026210
+  "updated_at": 1797026222
  }
 }
