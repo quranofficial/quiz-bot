@@ -428,8 +428,17 @@
     "q090342db",
     "q0f93726b"
    ],
-   "idx": 0,
-   "answers": [],
+   "idx": 1,
+   "answers": [
+    {
+     "qid": "q090342db",
+     "correct": false,
+     "qtext": "Test",
+     "chosen": "B) B.2",
+     "right": "D) D. All Correct",
+     "has_image": false
+    }
+   ],
    "ts": 1797026140.474856,
    "src": "section",
    "event_id": null,
@@ -518,6 +527,6 @@
   }
  },
  "meta": {
-  "updated_at": 1797026140
+  "updated_at": 1797026154
  }
 }
