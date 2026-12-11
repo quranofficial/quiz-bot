@@ -365,9 +365,24 @@
    "teacher": false,
    "username": "@x6lizz",
    "joined": 1797025960,
-   "stats": {},
+   "stats": {
+    "quizzes": 1,
+    "total": 0,
+    "correct": 0,
+    "last_quiz_at": 1797026117,
+    "by_folder": {
+     "تاقیکردنەوەی تایبەت": {
+      "q": 0,
+      "c": 0
+     }
+    }
+   },
    "flashcards": [],
-   "last_quiz": null,
+   "last_quiz": {
+    "qids": [],
+    "title": "تاقیکردنەوەی تایبەت",
+    "ts": 1797026117
+   },
    "uid": 8271842308
   }
  },
@@ -404,24 +419,7 @@
  "reports": {},
  "inbox": {},
  "events": {},
- "sessions": {
-  "5255941339": {
-   "uid": 5255941339,
-   "folder_id": "custom",
-   "folder_title": "تاقیکردنەوەی تایبەت",
-   "qids": [
-    "q0f93726b",
-    "q090342db"
-   ],
-   "idx": 0,
-   "answers": [],
-   "ts": 1796909792.2180915,
-   "src": "section",
-   "event_id": null,
-   "date": null,
-   "extra": {}
-  }
- },
+ "sessions": {},
  "wizard": {
   "8634363348": {
    "flow": "mq",
@@ -500,18 +498,9 @@
    "flow": "reg",
    "step": "name",
    "data": {}
-  },
-  "8271842308": {
-   "flow": "quiznum",
-   "step": "num",
-   "data": {
-    "fid": "custom",
-    "title": "تاقیکردنەوەی تایبەت",
-    "n": 2
-   }
   }
  },
  "meta": {
-  "updated_at": 1797026086
+  "updated_at": 1797026118
  }
 }
