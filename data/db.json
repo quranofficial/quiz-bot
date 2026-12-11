@@ -505,12 +505,16 @@
    "flow": "mq",
    "step": "sel",
    "data": {
-    "sel": [],
-    "path": []
+    "sel": [
+     "f_sample_sec"
+    ],
+    "path": [
+     "f_sample_sec"
+    ]
    }
   }
  },
  "meta": {
-  "updated_at": 1797026065
+  "updated_at": 1797026072
  }
 }
