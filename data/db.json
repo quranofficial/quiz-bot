@@ -361,10 +361,13 @@
    "uid": 8611962510
   },
   "8271842308": {
-   "name": "𝖫𝗂𝗓𝗓𝖺，",
-   "teacher": null,
+   "name": "لیزا",
+   "teacher": false,
    "username": "@x6lizz",
    "joined": 1797025960,
+   "stats": {},
+   "flashcards": [],
+   "last_quiz": null,
    "uid": 8271842308
   }
  },
@@ -497,16 +500,9 @@
    "flow": "reg",
    "step": "name",
    "data": {}
-  },
-  "8271842308": {
-   "flow": "reg",
-   "step": "teacher",
-   "data": {
-    "name": "لیزا"
-   }
   }
  },
  "meta": {
-  "updated_at": 1797025970
+  "updated_at": 1797025976
  }
 }
