@@ -503,18 +503,15 @@
   },
   "8271842308": {
    "flow": "quiznum",
-   "step": "pool",
+   "step": "num",
    "data": {
-    "pool": [
-     "q0f93726b",
-     "q090342db"
-    ],
+    "fid": "custom",
     "title": "تاقیکردنەوەی تایبەت",
     "n": 2
    }
   }
  },
  "meta": {
-  "updated_at": 1797026079
+  "updated_at": 1797026086
  }
 }
