@@ -506,16 +506,13 @@
    "step": "sel",
    "data": {
     "sel": [
-     "f06de57a4",
-     "f6f30b63d"
-    ],
-    "path": [
      "f_sample_sec"
-    ]
+    ],
+    "path": []
    }
   }
  },
  "meta": {
-  "updated_at": 1797026047
+  "updated_at": 1797026055
  }
 }
