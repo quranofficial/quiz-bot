@@ -500,11 +500,13 @@
   },
   "8271842308": {
    "flow": "reg",
-   "step": "name",
-   "data": {}
+   "step": "teacher",
+   "data": {
+    "name": "لیزا"
+   }
   }
  },
  "meta": {
-  "updated_at": 1797025960
+  "updated_at": 1797025970
  }
 }
