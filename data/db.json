@@ -419,7 +419,24 @@
  "reports": {},
  "inbox": {},
  "events": {},
- "sessions": {},
+ "sessions": {
+  "8271842308": {
+   "uid": 8271842308,
+   "folder_id": "root",
+   "folder_title": "تاقیکردنەوەی گشتی",
+   "qids": [
+    "q090342db",
+    "q0f93726b"
+   ],
+   "idx": 0,
+   "answers": [],
+   "ts": 1797026140.474856,
+   "src": "section",
+   "event_id": null,
+   "date": null,
+   "extra": {}
+  }
+ },
  "wizard": {
   "8634363348": {
    "flow": "mq",
@@ -501,6 +518,6 @@
   }
  },
  "meta": {
-  "updated_at": 1797026118
+  "updated_at": 1797026140
  }
 }
