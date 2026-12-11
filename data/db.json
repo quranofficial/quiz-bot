@@ -507,15 +507,19 @@
    "data": {}
   },
   "8271842308": {
-   "flow": "mq",
-   "step": "sel",
+   "flow": "quiznum",
+   "step": "pool",
    "data": {
-    "sel": [],
-    "path": []
+    "pool": [
+     "q0f93726b",
+     "q090342db"
+    ],
+    "title": "تاقیکردنەوەی تایبەت",
+    "n": 2
    }
   }
  },
  "meta": {
-  "updated_at": 1797026233
+  "updated_at": 1797026239
  }
 }
