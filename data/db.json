@@ -436,9 +436,12 @@
   },
   "7311852537": {
    "name": "Mardin",
-   "teacher": null,
+   "teacher": false,
    "username": "@mardin_sleman",
    "joined": 1797455851,
+   "stats": {},
+   "flashcards": [],
+   "last_quiz": null,
    "uid": 7311852537
   }
  },
@@ -596,16 +599,9 @@
    "flow": "reg",
    "step": "name",
    "data": {}
-  },
-  "7311852537": {
-   "flow": "reg",
-   "step": "teacher",
-   "data": {
-    "name": "Mardin"
-   }
   }
  },
  "meta": {
-  "updated_at": 1797455859
+  "updated_at": 1797455868
  }
 }
