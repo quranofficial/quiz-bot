@@ -478,7 +478,24 @@
  "reports": {},
  "inbox": {},
  "events": {},
- "sessions": {},
+ "sessions": {
+  "7311852537": {
+   "uid": 7311852537,
+   "folder_id": "custom",
+   "folder_title": "تاقیکردنەوەی تایبەت",
+   "qids": [
+    "q090342db",
+    "q0f93726b"
+   ],
+   "idx": 0,
+   "answers": [],
+   "ts": 1797456052.6762474,
+   "src": "section",
+   "event_id": null,
+   "date": null,
+   "extra": {}
+  }
+ },
  "wizard": {
   "8634363348": {
    "flow": "mq",
@@ -601,15 +618,19 @@
    "data": {}
   },
   "7311852537": {
-   "flow": "mq",
-   "step": "sel",
+   "flow": "quiznum",
+   "step": "pool",
    "data": {
-    "sel": [],
-    "path": []
+    "pool": [
+     "q0f93726b",
+     "q090342db"
+    ],
+    "title": "تاقیکردنەوەی تایبەت",
+    "n": 2
    }
   }
  },
  "meta": {
-  "updated_at": 1797456042
+  "updated_at": 1797456052
  }
 }
