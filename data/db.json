@@ -599,9 +599,20 @@
    "flow": "reg",
    "step": "name",
    "data": {}
+  },
+  "7311852537": {
+   "flow": "ask",
+   "step": "nav",
+   "data": {
+    "path": [
+     "f01998251"
+    ],
+    "text": null,
+    "photo": null
+   }
   }
  },
  "meta": {
-  "updated_at": 1797455965
+  "updated_at": 1797455984
  }
 }
