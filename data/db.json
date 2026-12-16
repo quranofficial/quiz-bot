@@ -440,25 +440,25 @@
    "username": "@mardin_sleman",
    "joined": 1797455851,
    "stats": {
-    "quizzes": 1,
-    "total": 2,
-    "correct": 1,
-    "last_quiz_at": 1797456087,
+    "quizzes": 2,
+    "total": 4,
+    "correct": 3,
+    "last_quiz_at": 1797456143,
     "by_folder": {
      "تاقیکردنەوەی تایبەت": {
-      "q": 2,
-      "c": 1
+      "q": 4,
+      "c": 3
      }
     }
    },
    "flashcards": [],
    "last_quiz": {
     "qids": [
-     "q090342db",
-     "q0f93726b"
+     "q0f93726b",
+     "q090342db"
     ],
     "title": "تاقیکردنەوەی تایبەت",
-    "ts": 1797456087
+    "ts": 1797456143
    },
    "uid": 7311852537
   }
@@ -496,33 +496,7 @@
  "reports": {},
  "inbox": {},
  "events": {},
- "sessions": {
-  "7311852537": {
-   "uid": 7311852537,
-   "folder_id": "custom",
-   "folder_title": "تاقیکردنەوەی تایبەت",
-   "qids": [
-    "q0f93726b",
-    "q090342db"
-   ],
-   "idx": 1,
-   "answers": [
-    {
-     "qid": "q0f93726b",
-     "correct": true,
-     "qtext": "ژمارەی ئێسکەکان: جەستەی مرۆڤێکی پێگەیشتوو لە ___ ئێسکی جیاواز پێکدێت.",
-     "chosen": "C) C. ٢٠٦",
-     "right": "C) C. ٢٠٦",
-     "has_image": true
-    }
-   ],
-   "ts": 1797456128.2089822,
-   "src": "section",
-   "event_id": null,
-   "date": null,
-   "extra": {}
-  }
- },
+ "sessions": {},
  "wizard": {
   "8634363348": {
    "flow": "mq",
@@ -658,6 +632,6 @@
   }
  },
  "meta": {
-  "updated_at": 1797456134
+  "updated_at": 1797456143
  }
 }
