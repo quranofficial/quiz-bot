@@ -619,19 +619,17 @@
    "data": {}
   },
   "7311852537": {
-   "flow": "quiznum",
-   "step": "pool",
+   "flow": "mq",
+   "step": "sel",
    "data": {
-    "pool": [
-     "q0f93726b",
-     "q090342db"
+    "sel": [
+     "f01998251"
     ],
-    "title": "تاقیکردنەوەی تایبەت",
-    "n": 2
+    "path": []
    }
   }
  },
  "meta": {
-  "updated_at": 1797456087
+  "updated_at": 1797456105
  }
 }
