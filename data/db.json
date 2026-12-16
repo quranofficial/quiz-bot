@@ -439,9 +439,27 @@
    "teacher": false,
    "username": "@mardin_sleman",
    "joined": 1797455851,
-   "stats": {},
+   "stats": {
+    "quizzes": 1,
+    "total": 2,
+    "correct": 1,
+    "last_quiz_at": 1797456087,
+    "by_folder": {
+     "تاقیکردنەوەی تایبەت": {
+      "q": 2,
+      "c": 1
+     }
+    }
+   },
    "flashcards": [],
-   "last_quiz": null,
+   "last_quiz": {
+    "qids": [
+     "q090342db",
+     "q0f93726b"
+    ],
+    "title": "تاقیکردنەوەی تایبەت",
+    "ts": 1797456087
+   },
    "uid": 7311852537
   }
  },
@@ -478,33 +496,7 @@
  "reports": {},
  "inbox": {},
  "events": {},
- "sessions": {
-  "7311852537": {
-   "uid": 7311852537,
-   "folder_id": "custom",
-   "folder_title": "تاقیکردنەوەی تایبەت",
-   "qids": [
-    "q090342db",
-    "q0f93726b"
-   ],
-   "idx": 1,
-   "answers": [
-    {
-     "qid": "q090342db",
-     "correct": false,
-     "qtext": "Test",
-     "chosen": "A) A. 1",
-     "right": "D) D. All Correct",
-     "has_image": false
-    }
-   ],
-   "ts": 1797456052.6762474,
-   "src": "section",
-   "event_id": null,
-   "date": null,
-   "extra": {}
-  }
- },
+ "sessions": {},
  "wizard": {
   "8634363348": {
    "flow": "mq",
@@ -640,6 +632,6 @@
   }
  },
  "meta": {
-  "updated_at": 1797456067
+  "updated_at": 1797456087
  }
 }
