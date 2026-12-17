@@ -463,10 +463,13 @@
    "uid": 7311852537
   },
   "7351120069": {
-   "name": "Rasty",
-   "teacher": null,
+   "name": "..",
+   "teacher": false,
    "username": "@Rasty8909",
    "joined": 1797523030,
+   "stats": {},
+   "flashcards": [],
+   "last_quiz": null,
    "uid": 7351120069
   }
  },
@@ -636,16 +639,9 @@
     "title": "تاقیکردنەوەی تایبەت",
     "n": 2
    }
-  },
-  "7351120069": {
-   "flow": "reg",
-   "step": "teacher",
-   "data": {
-    "name": ".."
-   }
   }
  },
  "meta": {
-  "updated_at": 1797523047
+  "updated_at": 1797523057
  }
 }
