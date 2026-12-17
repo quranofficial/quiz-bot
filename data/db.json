@@ -639,9 +639,18 @@
     "text": null,
     "photo": null
    }
+  },
+  "7311852537": {
+   "flow": "ask",
+   "step": "nav",
+   "data": {
+    "path": [],
+    "text": null,
+    "photo": null
+   }
   }
  },
  "meta": {
-  "updated_at": 1797524644
+  "updated_at": 1797524681
  }
 }
