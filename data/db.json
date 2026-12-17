@@ -642,15 +642,18 @@
   },
   "7311852537": {
    "flow": "ask",
-   "step": "nav",
+   "step": "text",
    "data": {
-    "path": [],
+    "path": [
+     "f01998251",
+     "fc18be343"
+    ],
     "text": null,
     "photo": null
    }
   }
  },
  "meta": {
-  "updated_at": 1797524681
+  "updated_at": 1797524691
  }
 }
