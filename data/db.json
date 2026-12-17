@@ -639,9 +639,18 @@
     "title": "تاقیکردنەوەی تایبەت",
     "n": 2
    }
+  },
+  "7351120069": {
+   "flow": "ask",
+   "step": "nav",
+   "data": {
+    "path": [],
+    "text": null,
+    "photo": null
+   }
   }
  },
  "meta": {
-  "updated_at": 1797523057
+  "updated_at": 1797523061
  }
 }
