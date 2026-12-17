@@ -639,21 +639,9 @@
     "text": null,
     "photo": null
    }
-  },
-  "7311852537": {
-   "flow": "quiznum",
-   "step": "pool",
-   "data": {
-    "pool": [
-     "q0f93726b",
-     "q090342db"
-    ],
-    "title": "تاقیکردنەوەی تایبەت",
-    "n": 2
-   }
   }
  },
  "meta": {
-  "updated_at": 1797524633
+  "updated_at": 1797524644
  }
 }
